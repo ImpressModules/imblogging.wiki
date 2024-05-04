@@ -67,7 +67,7 @@ A major appeal is to clone the module or change the location of their installati
 Example: Simply install the module with the directory blog and not imblogging. 
 
 ## SEO Feature
-[http://www.impresscms.org/modules/iforum/viewtopic.php?post_id 22585#forumpost22585 SEO (something similar to our content manager)] Accepted, it will be As for SEO, yes, our IcmsPersistable Framework has (or will, I need to check) this built in so it shall be included in the module very soon. Everything is already there (short_url field...) --GibaPhp 09:52, 17 September 2008 (EDT)
+[SEO Feature](https://www.impresscms.org/modules/iforum/viewtopic.php?post_id=22594#forumpost22594) SEO (something similar to our content manager)] Accepted, it will be As for SEO, yes, our IcmsPersistable Framework has (or will, I need to check) this built in so it shall be included in the module very soon. Everything is already there (short_url field...) --GibaPhp 09:52, 17 September 2008 (EDT)
 
 ## Theme per Poster
 Option to select customised theme based on user selected? Useful for multi-user blog sites  I agree too, exelent idea --GibaPhp 07:40, 29 September 2008 (EDT)
